@@ -66862,7 +66862,8 @@
       "lightfastness": null,
       "isVegan": null,
       "isDiscontinued": false,
-      "hue": "–"
+      "hue": "–",
+      "swatchImage": "/uploads/blick/BL-magenta.png"
     },
     {
       "id": "blick-cobalt-violet",
@@ -66960,7 +66961,8 @@
       "lightfastness": null,
       "isVegan": null,
       "isDiscontinued": false,
-      "hue": "–"
+      "hue": "–",
+      "swatchImage": "/uploads/blick/BL-french-ultramarine-blue.png"
     },
     {
       "id": "blick-phthalo-blue",
@@ -67057,7 +67059,8 @@
       "lightfastness": null,
       "isVegan": null,
       "isDiscontinued": false,
-      "hue": "–"
+      "hue": "–",
+      "swatchImage": "/uploads/blick/BL-cerulean-blue.png"
     },
     {
       "id": "blick-cobalt-turquoise",
@@ -67073,7 +67076,8 @@
       "lightfastness": null,
       "isVegan": null,
       "isDiscontinued": false,
-      "hue": "–"
+      "hue": "–",
+      "swatchImage": "/uploads/blick/BL-cobalt-turquoise.png"
     },
     {
       "id": "blick-viridian",
@@ -67303,7 +67307,8 @@
       "lightfastness": null,
       "isVegan": null,
       "isDiscontinued": false,
-      "hue": "–"
+      "hue": "–",
+      "swatchImage": "/uploads/blick/BL-burnt-sienna.png"
     },
     {
       "id": "blick-indian-red",
@@ -67404,7 +67409,8 @@
       "lightfastness": null,
       "isVegan": null,
       "isDiscontinued": false,
-      "hue": "Hue"
+      "hue": "Hue",
+      "swatchImage": "/uploads/blick/BL-sepia.png"
     },
     {
       "id": "blick-davys-gray",
