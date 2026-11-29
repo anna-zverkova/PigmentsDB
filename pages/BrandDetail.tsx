@@ -40,6 +40,8 @@ export const BrandDetail: React.FC = () => {
         ? '/pdfs/A_Gallo_color_chart.pdf'
       : brand.id === 'grumbacher-finest'
         ? '/pdfs/grumbacher-finest-colour-chart.pdf'
+      : brand.id === 'blick'
+        ? '/pdfs/blick-artists-watercolor.pdf'
       : undefined;
   const colourChartLabel = brand.id === 'daler-rowney-prof'
     ? 'View Daler Rowney Professional colour chart (PDF)'
@@ -51,6 +53,8 @@ export const BrandDetail: React.FC = () => {
         ? 'View A Gallo colour chart (PDF)'
       : brand.id === 'grumbacher-finest'
         ? 'View Grumbacher Finest colour chart (PDF)'
+      : brand.id === 'blick'
+        ? 'View Blick Artists Watercolor colour chart (PDF)'
       : 'View Kusakabe colour chart (PDF)';
 
   return (
