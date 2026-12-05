@@ -2244,7 +2244,7 @@ var paints_default = {
         "PR102",
         "PBk8"
       ],
-      hex: "#E6D9C6",
+      hex: "#B79D8A",
       transparency: "Transparent",
       staining: "Medium-Staining",
       granulation: "Low",
@@ -2512,7 +2512,7 @@ var paints_default = {
         "PBr7",
         "PR102"
       ],
-      hex: "#E6D9C6",
+      hex: "#4F463F",
       transparency: "Transparent",
       staining: "Medium-Staining",
       granulation: "Low",
@@ -2537,7 +2537,7 @@ var paints_default = {
       pigmentCodes: [
         "PBr33"
       ],
-      hex: "#E6D9C6",
+      hex: "#C77D59",
       transparency: "Transparent",
       staining: "Medium-Staining",
       granulation: "Low",
@@ -3015,7 +3015,7 @@ var paints_default = {
       pigmentCodes: [
         "PB60"
       ],
-      hex: "#E6D9C6",
+      hex: "#7B94BD",
       transparency: "Transparent",
       staining: "Medium-Staining",
       granulation: "Low",
@@ -3333,7 +3333,7 @@ var paints_default = {
         "PB28",
         "PR264"
       ],
-      hex: "#E6D9C6",
+      hex: "#8593B4",
       transparency: "Transparent",
       staining: "Medium-Staining",
       granulation: "Low",
@@ -4704,7 +4704,7 @@ var paints_default = {
       pigmentCodes: [
         "PBk11"
       ],
-      hex: "#E6D9C6",
+      hex: "#4D4947",
       transparency: "Transparent",
       staining: "Medium-Staining",
       granulation: "Low",
@@ -4810,7 +4810,7 @@ var paints_default = {
         "PR102",
         "PBk7"
       ],
-      hex: "#E6D9C6",
+      hex: "#B1AB9E",
       transparency: "Transparent",
       staining: "Medium-Staining",
       granulation: "Low",
@@ -4837,7 +4837,7 @@ var paints_default = {
         "PB15",
         "PV23"
       ],
-      hex: "#E6D9C6",
+      hex: "#858D96",
       transparency: "Transparent",
       staining: "Medium-Staining",
       granulation: "Low",
@@ -4864,7 +4864,7 @@ var paints_default = {
         "PB15",
         "PV55"
       ],
-      hex: "#E6D9C6",
+      hex: "#7A8585",
       transparency: "Transparent",
       staining: "Medium-Staining",
       granulation: "Low",
@@ -4891,13 +4891,13 @@ var paints_default = {
         "PB15",
         "PV3"
       ],
-      hex: "#E6D9C6",
+      hex: "#40404D",
       transparency: "Transparent",
       staining: "Medium-Staining",
       granulation: "Low",
       lightfastness: "Unknown",
       isVegan: true,
-      isDiscontinued: true,
+      isDiscontinued: false,
       series: null,
       paintNumber: "812",
       swatchImage: "/uploads/white-nights/WH-paynes-gray-pv3.png",
@@ -4999,7 +4999,7 @@ var paints_default = {
       pigmentCodes: [
         "PBk28"
       ],
-      hex: "#E6D9C6",
+      hex: "#424245",
       transparency: "Transparent",
       staining: "Medium-Staining",
       granulation: "Low",
@@ -5024,7 +5024,7 @@ var paints_default = {
       pigmentCodes: [
         "PBr29"
       ],
-      hex: "#E6D9C6",
+      hex: "#1F1919",
       transparency: "Transparent",
       staining: "Medium-Staining",
       granulation: "Low",
@@ -5049,7 +5049,7 @@ var paints_default = {
       pigmentCodes: [
         "PBk31"
       ],
-      hex: "#E6D9C6",
+      hex: "#485042",
       transparency: "Transparent",
       staining: "Medium-Staining",
       granulation: "Low",
