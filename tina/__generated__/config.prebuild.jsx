@@ -39,6 +39,16 @@ var brands_default = {
       country: "United Kingdom"
     },
     {
+      id: "saa",
+      name: "SAA",
+      logo: "SAA",
+      description: "SAA Artists Watercolour Paint is a student-grade brand that is part of the Cass Art business and is being discontinued in favour of Cass Art watercolour paint.",
+      website: "#",
+      country: "United Kingdom",
+      status: "Student",
+      binder: "Gum arabic"
+    },
+    {
       id: "da-vinci",
       name: "Da Vinci Paints",
       logo: "DV",
@@ -93970,6 +93980,33 @@ var paints_default = {
       collection: "Currents",
       paintNumber: "144",
       swatchImage: "/uploads/prima/blue-fin-144.png"
+    },
+    {
+      id: "saa-lemon-yellow",
+      brandId: "saa",
+      name: "Lemon Yellow",
+      pigmentCodes: [
+        "PY74",
+        "PY3"
+      ],
+      hex: "#E6D9C6",
+      transparency: "Transparent",
+      staining: null,
+      granulation: null,
+      lightfastness: "Yes",
+      isVegan: null,
+      isDiscontinued: false,
+      performance: "Professional",
+      toxicity: null,
+      collection: "Online Exclusive",
+      swatchImage: "/uploads/saa-lemon-yellow.png",
+      recommendedSurface: "Watercolour paper",
+      type: "Watercolour",
+      binder: "Gum Arabic",
+      recommendedBrushType: "Natural, synthetic or mixed watercolour brushes.",
+      form: "Tube",
+      recommendedFor: "Professional",
+      onlineExclusive: true
     }
   ]
 };

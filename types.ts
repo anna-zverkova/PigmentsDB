@@ -67,6 +67,13 @@ export interface Paint {
   performance?: string; // e.g. "Professional", "Student"
   toxicity?: string; // e.g. "A", "C", "Prop 65"
   collection?: string; // e.g. "PrimaTek", "Professional Water Colour"
+  recommendedSurface?: string;
+  type?: string;
+  binder?: string;
+  recommendedBrushType?: string;
+  form?: string;
+  recommendedFor?: string;
+  onlineExclusive?: boolean;
 }
 
 export interface ComparisonContextType {

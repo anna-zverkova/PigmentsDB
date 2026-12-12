@@ -35,6 +35,16 @@
       "country": "United Kingdom"
     },
     {
+      "id": "saa",
+      "name": "SAA",
+      "logo": "SAA",
+      "description": "SAA Artists Watercolour Paint is a student-grade brand that is part of the Cass Art business and is being discontinued in favour of Cass Art watercolour paint.",
+      "website": "#",
+      "country": "United Kingdom",
+      "status": "Student",
+      "binder": "Gum arabic"
+    },
+    {
       "id": "da-vinci",
       "name": "Da Vinci Paints",
       "logo": "DV",
