@@ -348,9 +348,10 @@ var brands_default = {
       id: "turner",
       name: "Turner",
       logo: "T",
-      description: "",
+      description: "Turner is a professional watercolour paint, combining the finest pure pigments and gum arabic with high lightfast ratings and superb transparency and flow. Made with gum arabic and pigments and no fillers added.",
       website: "#",
-      country: "Japan"
+      country: "Japan",
+      binder: "Gum arabic"
     },
     {
       id: "utrecht",
