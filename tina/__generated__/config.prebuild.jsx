@@ -242,7 +242,8 @@ var brands_default = {
       description: "Mijello Mission Gold is a professional Korean watercolor line known for vibrant, clean pigments and smooth handling.",
       website: "#",
       country: "Korea",
-      status: "Professional"
+      status: "Professional",
+      binder: "7 different natural, water-soluble agents, including honey, guar gum, gum arabic, and sorbitol"
     },
     {
       id: "natural-pigments",
