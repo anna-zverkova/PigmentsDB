@@ -33039,7 +33039,7 @@ var paints_default = {
       isVegan: false,
       paintNumber: "N/A",
       performance: "Professional",
-      swatchImage: null,
+      swatchImage: "/uploads/art-spectrum/AS-cobalt-blue.png",
       hue: "\u2013",
       isDiscontinued: false
     },
@@ -33371,7 +33371,7 @@ var paints_default = {
       isVegan: false,
       paintNumber: "N/A",
       performance: "Professional",
-      swatchImage: null,
+      swatchImage: "/uploads/art-spectrum/AS-sap-green-permanent.png",
       hue: "Hue",
       isDiscontinued: false
     },
@@ -33515,7 +33515,7 @@ var paints_default = {
       isVegan: false,
       paintNumber: "N/A",
       performance: "Professional",
-      swatchImage: null,
+      swatchImage: "/uploads/art-spectrum/AS-burnt-sienna-hue.png",
       hue: "\u2013",
       isDiscontinued: false
     },
