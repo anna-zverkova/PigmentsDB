@@ -232,7 +232,8 @@ var brands_default = {
       description: "MaimeriBlu is an Italian professional watercolor line known for strong pigments and a traditional European palette.",
       website: "#",
       country: "Italy",
-      status: "Professional"
+      status: "Professional",
+      binder: "Gum arabic"
     },
     {
       id: "mijello",
