@@ -30656,7 +30656,7 @@ var paints_default = {
       isVegan: false,
       paintNumber: "N/A",
       performance: "Professional",
-      swatchImage: null,
+      swatchImage: "/uploads/blockx/BL-permanent-orange.png",
       hue: "\u2013",
       isDiscontinued: false
     },
@@ -30756,7 +30756,7 @@ var paints_default = {
       isVegan: false,
       paintNumber: "N/A",
       performance: "Professional",
-      swatchImage: null,
+      swatchImage: "/uploads/blockx/BL-cadmium-red.png",
       hue: "\u2013",
       isDiscontinued: false
     },
@@ -30876,7 +30876,7 @@ var paints_default = {
       isVegan: false,
       paintNumber: "N/A",
       performance: "Professional",
-      swatchImage: null,
+      swatchImage: "/uploads/blockx/BL-quinacridone-magenta.png",
       hue: "\u2013",
       isDiscontinued: false
     },
@@ -30976,7 +30976,7 @@ var paints_default = {
       isVegan: false,
       paintNumber: "N/A",
       performance: "Professional",
-      swatchImage: null,
+      swatchImage: "/uploads/blockx/BL-ultramarine-violet.png",
       hue: "\u2013",
       isDiscontinued: false
     },
@@ -31117,7 +31117,7 @@ var paints_default = {
       isVegan: false,
       paintNumber: "N/A",
       performance: "Professional",
-      swatchImage: null,
+      swatchImage: "/uploads/blockx/BL-french-ultramarine-blue-dark.png",
       hue: "\u2013",
       isDiscontinued: false
     },
