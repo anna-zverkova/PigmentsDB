@@ -30,6 +30,8 @@ export const BrandDetail: React.FC = () => {
   const comment = brand.comment?.trim();
   const colourChartHref = brand.id === 'kusakabe'
     ? '/pdfs/kusakabe-colour-chart.pdf'
+    : brand.id === 'art-spectrum'
+      ? '/pdfs/art-spectrum-colour-chart.pdf'
     : brand.id === 'daler-rowney-prof'
       ? '/pdfs/daler-rowney-prof-colour-chart.pdf'
       : brand.id === 'white-nights'
@@ -47,6 +49,8 @@ export const BrandDetail: React.FC = () => {
       : undefined;
   const colourChartLabel = brand.id === 'daler-rowney-prof'
     ? 'View Daler Rowney Professional colour chart (PDF)'
+    : brand.id === 'art-spectrum'
+      ? 'View Art Spectrum colour chart (PDF)'
     : brand.id === 'white-nights'
       ? 'View White Nights colour chart (PDF)'
       : brand.id === 'ds'
