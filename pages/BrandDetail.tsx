@@ -42,6 +42,8 @@ export const BrandDetail: React.FC = () => {
         ? '/pdfs/grumbacher-finest-colour-chart.pdf'
       : brand.id === 'blick'
         ? '/pdfs/blick-artists-watercolor.pdf'
+      : brand.id === 'roman-szmal'
+        ? '/pdfs/roman-szmal-colour-chart.pdf'
       : undefined;
   const colourChartLabel = brand.id === 'daler-rowney-prof'
     ? 'View Daler Rowney Professional colour chart (PDF)'
@@ -55,6 +57,8 @@ export const BrandDetail: React.FC = () => {
         ? 'View Grumbacher Finest colour chart (PDF)'
       : brand.id === 'blick'
         ? 'View Blick Artists Watercolor colour chart (PDF)'
+      : brand.id === 'roman-szmal'
+        ? 'View Roman Szmal colour chart (PDF)'
       : 'View Kusakabe colour chart (PDF)';
 
   return (
