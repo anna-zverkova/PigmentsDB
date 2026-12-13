@@ -41102,7 +41102,7 @@
       "isDiscontinued": false,
       "series": null,
       "paintNumber": null,
-      "swatchImage": null,
+      "swatchImage": "/uploads/da-vinci/DA-Arylide-Yellow-FGL.png",
       "stainingVsLifting": null,
       "flow": null,
       "tintingStrength": null,
@@ -41456,7 +41456,7 @@
       "isDiscontinued": false,
       "series": null,
       "paintNumber": null,
-      "swatchImage": null,
+      "swatchImage": "/uploads/da-vinci/DA-Vermilion-Hue.png",
       "stainingVsLifting": null,
       "flow": null,
       "tintingStrength": null,
@@ -93576,6 +93576,7 @@
     },
     {
       "id": "da-vinci-paints-da-vinci-red-tint",
+      "swatchImage": "/uploads/da-vinci/DA-Da-Vinci-Red-Tint.png",
       "brandId": "da-vinci",
       "name": "Da Vinci Red Tint",
       "pigmentCodes": ["PR254", "PW6"],
@@ -93585,6 +93586,7 @@
     },
     {
       "id": "da-vinci-paints-perylene-violet",
+      "swatchImage": "/uploads/da-vinci/DA-Perylene-Violet.png",
       "brandId": "da-vinci",
       "name": "Perylene Violet",
       "pigmentCodes": ["PV29"],
@@ -93594,6 +93596,7 @@
     },
     {
       "id": "da-vinci-paints-magenta-rose-quin",
+      "swatchImage": "/uploads/da-vinci/DA-Magenta-Rose-Quin.png",
       "brandId": "da-vinci",
       "name": "Magenta Rose (Quin)",
       "pigmentCodes": ["PR122"],
@@ -93603,6 +93606,7 @@
     },
     {
       "id": "da-vinci-paints-twilight",
+      "swatchImage": "/uploads/da-vinci/DA-Twilight.png",
       "brandId": "da-vinci",
       "name": "Twilight",
       "pigmentCodes": ["PB29", "PV29"],
@@ -93612,6 +93616,7 @@
     },
     {
       "id": "da-vinci-paints-stormy-blue",
+      "swatchImage": "/uploads/da-vinci/DA-Stormy-Blue.png",
       "brandId": "da-vinci",
       "name": "Stormy Blue",
       "pigmentCodes": ["PB60", "PR101"],
@@ -93621,6 +93626,7 @@
     },
     {
       "id": "da-vinci-paints-jackson-blue",
+      "swatchImage": "/uploads/da-vinci/DA-Jackson-Blue.png",
       "brandId": "da-vinci",
       "name": "Jackson Blue",
       "pigmentCodes": ["PB28", "PV23"],
@@ -93630,6 +93636,7 @@
     },
     {
       "id": "da-vinci-paints-manganese-blue-mix",
+      "swatchImage": "/uploads/da-vinci/DA-Manganese-Blue-Mix.png",
       "brandId": "da-vinci",
       "name": "Manganese Blue (Mix)",
       "pigmentCodes": ["PB33", "PB15"],
@@ -93639,6 +93646,7 @@
     },
     {
       "id": "da-vinci-paints-denises-turquoise",
+      "swatchImage": "/uploads/da-vinci/DA-Denises-Turquoise.png",
       "brandId": "da-vinci",
       "name": "Denise’s Turquoise",
       "pigmentCodes": ["PW6", "PB29", "PG7"],
@@ -93702,6 +93710,7 @@
     },
     {
       "id": "da-vinci-paints-sage-and-amber",
+      "swatchImage": "/uploads/da-vinci/DA-Sage-and-Amber.png",
       "brandId": "da-vinci",
       "name": "Sage & Amber",
       "pigmentCodes": ["PB36", "PG7", "PO62", "PW6"],
