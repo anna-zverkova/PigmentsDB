@@ -48,9 +48,10 @@
       "id": "da-vinci",
       "name": "Da Vinci Paints",
       "logo": "DV",
-      "description": "",
+      "description": "Carefully crafted in small batches for three generations, Da Vinci watercolors have unmatched performance, quality, and value. We handcraft our watercolors to exact standards using only the finest quality natural gum and the highest concentration of finely milled, premium pigments. Enjoy Da Vinci watercolors straight from the tube or dried in pans to experience the beautiful vibrancy, excellent dispersion, and remarkable rewetting properties.",
       "website": "#",
-      "country": "United States"
+      "country": "United States",
+      "binder": "Gum arabic"
     },
     {
       "id": "daler-rowney-prof",
