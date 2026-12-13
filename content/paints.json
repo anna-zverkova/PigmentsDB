@@ -93656,6 +93656,7 @@
     },
     {
       "id": "da-vinci-paints-charlie-o-blue",
+      "swatchImage": "/uploads/da-vinci/DA-Charlie-O-Blue.png",
       "brandId": "da-vinci",
       "name": "Charlie O’Blue",
       "pigmentCodes": ["PB15:4", "PB7", "PW6"],
@@ -93665,6 +93666,7 @@
     },
     {
       "id": "da-vinci-paints-sea-and-sky",
+      "swatchImage": "/uploads/da-vinci/DA-Sea-and-Sky.png",
       "brandId": "da-vinci",
       "name": "Sea & Sky",
       "pigmentCodes": ["PB15", "PW6"],
@@ -93674,6 +93676,7 @@
     },
     {
       "id": "da-vinci-paints-cobalt-turquoise",
+      "swatchImage": "/uploads/da-vinci/DA-Cobalt-Turquoise.png",
       "brandId": "da-vinci",
       "name": "Cobalt Turquoise",
       "pigmentCodes": ["PB36"],
@@ -93683,6 +93686,7 @@
     },
     {
       "id": "da-vinci-paints-denises-new-green",
+      "swatchImage": "/uploads/da-vinci/DA-Denises-New-Green.png",
       "brandId": "da-vinci",
       "name": "Denise’s New Green",
       "pigmentCodes": ["PB16", "PR101", "PY83"],
@@ -93692,6 +93696,7 @@
     },
     {
       "id": "da-vinci-paints-mint-green",
+      "swatchImage": "/uploads/da-vinci/DA-Mint-Green.png",
       "brandId": "da-vinci",
       "name": "Mint Green",
       "pigmentCodes": ["PG7", "PY3", "PW6"],
