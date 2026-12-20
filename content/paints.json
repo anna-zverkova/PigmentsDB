@@ -42344,10 +42344,10 @@
       "granulation": "Medium",
       "lightfastness": "4/4",
       "isVegan": true,
-      "isDiscontinued": false,
+      "isDiscontinued": true,
       "series": null,
       "paintNumber": "234",
-      "swatchImage": null,
+      "swatchImage": "/uploads/da-vinci/DA-Cobalt-Blue.png",
       "stainingVsLifting": null,
       "flow": null,
       "tintingStrength": null,
@@ -43735,7 +43735,8 @@
       "brandId": "da-vinci",
       "name": "Iridescent Burnt Sienna",
       "pigmentCodes": [
-        "No codes"
+        "PBr7",
+        "Mica Platelets - Transparent"
       ],
       "hue": "–",
       "hex": "#CA7C58",
@@ -43760,7 +43761,8 @@
       "brandId": "da-vinci",
       "name": "Iridescent Hansa Yellow",
       "pigmentCodes": [
-        "No codes"
+        "PY74",
+        "Mica Platelets - Transparent"
       ],
       "hue": "–",
       "hex": "#F4EB7A",
@@ -43783,9 +43785,10 @@
     {
       "id": "da-vinci-paints-iridescent-napthol-red",
       "brandId": "da-vinci",
-      "name": "Iridescent Napthol Red",
+      "name": "Iridescent Naphthol Red",
       "pigmentCodes": [
-        "No codes"
+        "PR170",
+        "Mica Platelets - Opaque"
       ],
       "hue": "–",
       "hex": "#E6D9C6",
@@ -43797,7 +43800,7 @@
       "isDiscontinued": false,
       "series": null,
       "paintNumber": "2257",
-      "swatchImage": null,
+      "swatchImage": "/uploads/da-vinci/DA-Iridescent-Naphthol-Red.png",
       "stainingVsLifting": null,
       "flow": null,
       "tintingStrength": null,
@@ -43810,7 +43813,8 @@
       "brandId": "da-vinci",
       "name": "Iridescent Phthalo Blue",
       "pigmentCodes": [
-        "No codes"
+        "PB15",
+        "Mica Platelets - Transparent"
       ],
       "hue": "–",
       "hex": "#5A7EB0",
@@ -43835,7 +43839,8 @@
       "brandId": "da-vinci",
       "name": "Iridescent Phthalo Green",
       "pigmentCodes": [
-        "No codes"
+        "PG7",
+        "Mica Platelets - Transparent"
       ],
       "hue": "–",
       "hex": "#6EAD8C",
@@ -43860,7 +43865,8 @@
       "brandId": "da-vinci",
       "name": "Iridescent Raw Sienna",
       "pigmentCodes": [
-        "No codes"
+        "PBr7",
+        "Mica Platelets - Semi-transparent"
       ],
       "hue": "–",
       "hex": "#E3B470",
@@ -93706,6 +93712,7 @@
     },
     {
       "id": "da-vinci-paints-peach",
+      "swatchImage": "/uploads/da-vinci/DA-Peach.png",
       "brandId": "da-vinci",
       "name": "Peach",
       "pigmentCodes": ["PR188", "PY65", "PY43", "PW6"],
@@ -93725,6 +93732,7 @@
     },
     {
       "id": "da-vinci-paints-harvest-moon",
+      "swatchImage": "/uploads/da-vinci/DA-Harvest-Moon.png",
       "brandId": "da-vinci",
       "name": "Harvest Moon",
       "pigmentCodes": ["PG7", "PY42", "PO62", "PY97"],
@@ -93734,6 +93742,7 @@
     },
     {
       "id": "da-vinci-paints-new-gold",
+      "swatchImage": "/uploads/da-vinci/DA-New-Gold.png",
       "brandId": "da-vinci",
       "name": "New Gold",
       "pigmentCodes": ["PR101", "PY83"],
@@ -93743,6 +93752,7 @@
     },
     {
       "id": "da-vinci-paints-olive-brown",
+      "swatchImage": "/uploads/da-vinci/DA-Olive-Brown.png",
       "brandId": "da-vinci",
       "name": "Olive Brown",
       "pigmentCodes": ["PV19"],
@@ -93752,6 +93762,7 @@
     },
     {
       "id": "da-vinci-paints-natural-hematite",
+      "swatchImage": "/uploads/da-vinci/DA-Natural-Hematite.png",
       "brandId": "da-vinci",
       "name": "Natural Hematite",
       "pigmentCodes": ["PR101"],
@@ -93761,6 +93772,7 @@
     },
     {
       "id": "da-vinci-paints-denises-gray",
+      "swatchImage": "/uploads/da-vinci/DA-Denises-Gray.png",
       "brandId": "da-vinci",
       "name": "Denise’s Gray",
       "pigmentCodes": ["PB36", "PR101"],
@@ -93770,6 +93782,7 @@
     },
     {
       "id": "da-vinci-paints-black-iron-oxide",
+      "swatchImage": "/uploads/da-vinci/DA-Black-Iron-Oxide.png",
       "brandId": "da-vinci",
       "name": "Black Iron Oxide",
       "pigmentCodes": ["PBk11"],
