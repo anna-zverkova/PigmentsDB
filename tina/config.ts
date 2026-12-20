@@ -563,6 +563,11 @@ export default defineConfig({
               },
               {
                 type: "string",
+                name: "yearFirstReleased",
+                label: "Year First Released",
+              },
+              {
+                type: "string",
                 name: "swatchImage",
                 label: "Swatch Image",
               },

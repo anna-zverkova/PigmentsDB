@@ -60,6 +60,7 @@ export interface Paint {
   
   // New fields for expanded table
   paintNumber?: string;
+  yearFirstReleased?: string;
   swatchImage?: string; // URL to professional swatch image
   stainingVsLifting?: string; // Descriptive text e.g. "Easy to lift"
   flow?: string; // e.g. "High", "Medium"

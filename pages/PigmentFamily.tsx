@@ -401,7 +401,7 @@ const PaintTable: React.FC<{ paints: Paint[] }> = ({ paints }) => {
 
     const headers = [
       "Pigment(s)", "Swatch", "Pigment Mix", "Paint Name", "Brand", "Colour",
-      "Paint Number", "Hue", "Series", "Light", "Staining Levels",
+      "Paint Number", "Year First Released", "Hue", "Series", "Light", "Staining Levels",
       "Granulation", "Transparency/Opacity", "Performance", "Toxicity",
       "Vegan", "Collection", "Action"
     ];
@@ -474,6 +474,7 @@ const PaintTable: React.FC<{ paints: Paint[] }> = ({ paints }) => {
                                 </td>
 
                                 <td className="px-4 py-3 text-neutral-600 font-mono text-xs whitespace-nowrap">{paint.paintNumber || '—'}</td>
+                                <td className="px-4 py-3 text-neutral-600 whitespace-nowrap">{paint.yearFirstReleased || '—'}</td>
                                 <td className="px-4 py-3 text-neutral-600 whitespace-nowrap">{paint.hue || '—'}</td>
                                 <td className="px-4 py-3 text-neutral-600 text-center whitespace-nowrap">{paint.series || '—'}</td>
                                 <td className="px-4 py-3 text-neutral-600 text-center whitespace-nowrap">{paint.lightfastness}</td>
